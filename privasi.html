@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kebijakan Privasi – Tadarus Bersama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Kebijakan Privasi</h1>
+    <p>Tadarus Bersama · Berlaku sejak 3 Desember 2026</p>
+  </header>
+  <main>
+    <p>Kebijakan ini menjelaskan data apa yang dikumpulkan aplikasi <strong>Tadarus Bersama</strong>
+      (paket Android <code>com.tadarusbersama.khatam</code>), untuk apa data itu dipakai, dengan siapa
+      dibagikan, dan bagaimana Anda dapat menghapusnya.</p>
+
+    <div class="kartu">
+      <strong>Ringkasnya:</strong>
+      <ul>
+        <li>Tidak ada iklan, tidak ada pelacakan/analitik, dan data Anda <strong>tidak dijual</strong>.</li>
+        <li>Membaca Al-Qur'an, jadwal shalat, dan arah kiblat bisa dipakai <strong>tanpa akun</strong>.</li>
+        <li>Akun hanya dibutuhkan untuk fitur grup (khatam bersama dan doa bersama).</li>
+        <li>Anda bisa menghapus akun kapan saja dari dalam aplikasi.</li>
+      </ul>
+    </div>
+
+    <h2>1. Data yang dikumpulkan</h2>
+    <table>
+      <tr><th>Jenis data</th><th>Rincian</th><th>Kapan</th></tr>
+      <tr>
+        <td>Akun</td>
+        <td>Alamat email, nama tampilan, dan foto profil (opsional, dipilih dari galeri Anda).
+          Bila masuk dengan Google: nama, email, dan foto profil akun Google Anda.
+          Kata sandi dikelola oleh layanan login dan tidak dapat kami lihat.</td>
+        <td>Saat mendaftar/masuk dan mengubah profil</td>
+      </tr>
+      <tr>
+        <td>Aktivitas grup</td>
+        <td>Grup yang Anda buat atau ikuti beserta peran Anda, kode undangan, sesi khatam,
+          juz yang Anda ambil/selesaikan, doa yang Anda tulis, aamiin, laporan konten, dan daftar
+          pengguna yang Anda blokir.</td>
+        <td>Saat memakai fitur Khatam</td>
+      </tr>
+      <tr>
+        <td>Notifikasi</td>
+        <td>ID instalasi Firebase untuk mengirim notifikasi ke HP Anda, pilihan jenis notifikasi,
+          dan antrean notifikasi yang dikirim.</td>
+        <td>Saat masuk akun (bila izin notifikasi diberikan)</td>
+      </tr>
+      <tr>
+        <td>Lokasi perkiraan</td>
+        <td>Lokasi HP dengan akurasi rendah. <strong>Tidak disimpan di server kami</strong>
+          (lihat bagian 2).</td>
+        <td>Hanya saat Anda menekan "Gunakan lokasi saya" di Jadwal Shalat atau membuka Arah Kiblat</td>
+      </tr>
+    </table>
+    <p>Data berikut <strong>hanya tersimpan di HP Anda</strong> dan tidak dikirim ke server kami:
+      bacaan terakhir, penanda ayat, pengaturan tampilan bacaan, dan audio murottal yang diunduh.</p>
+
+    <h2>2. Penggunaan lokasi</h2>
+    <ul>
+      <li><strong>Jadwal shalat:</strong> koordinat diubah menjadi nama provinsi dan kabupaten/kota
+        dengan layanan geocoder bawaan Android (disediakan Google). Setelah itu hanya
+        <em>nama provinsi dan kabupaten/kota</em> yang dikirim ke EQuran.id untuk mengambil jadwal
+        shalat Kemenag RI.</li>
+      <li><strong>Arah kiblat:</strong> dihitung di dalam HP dari koordinat Anda; koordinat tidak
+        dikirim ke mana pun.</li>
+      <li>Anda juga bisa memilih kota secara manual tanpa memberi izin lokasi.</li>
+    </ul>
+
+    <h2>3. Untuk apa data dipakai</h2>
+    <ul>
+      <li>Menjalankan akun dan fitur grup: membagi juz, menampilkan kemajuan khatam, doa bersama.</li>
+      <li>Mengirim notifikasi yang Anda pilih (sesi dimulai, pembagian juz, ajakan doa, khatam selesai,
+        pengingat).</li>
+      <li>Menjaga keamanan komunitas: laporan konten, blokir, dan pembatasan penyalahgunaan.</li>
+    </ul>
+
+    <h2>4. Siapa yang dapat melihat data Anda</h2>
+    <ul>
+      <li>Nama dan foto profil Anda terlihat oleh <strong>anggota grup yang sama</strong>.</li>
+      <li>Doa, aamiin, dan kemajuan juz terlihat oleh anggota grup tersebut.</li>
+      <li>Nama dan deskripsi grup <strong>publik</strong> dapat dilihat semua pengguna aplikasi.</li>
+      <li>Pengelola aplikasi dapat mengakses data di server untuk pemeliharaan dan menindaklanjuti
+        laporan konten.</li>
+    </ul>
+
+    <h2>5. Layanan pihak ketiga</h2>
+    <table>
+      <tr><th>Layanan</th><th>Kegunaan</th></tr>
+      <tr><td>Supabase</td><td>Database, login akun, penyimpanan foto profil, dan fungsi server.
+        Server dapat berada di luar Indonesia.</td></tr>
+      <tr><td>Google</td><td>Masuk dengan Google, Firebase Cloud Messaging (notifikasi), dan geocoder
+        Android (nama kota dari lokasi).</td></tr>
+      <tr><td>EQuran.id</td><td>Jadwal shalat (sumber Kemenag RI) dan audio murottal. Saat mengambil
+        data, alamat IP HP Anda terlihat oleh layanan tersebut.</td></tr>
+    </table>
+    <p>Setiap layanan di atas memproses data sesuai kebijakan privasinya masing-masing.</p>
+
+    <h2>6. Keamanan</h2>
+    <p>Semua komunikasi memakai koneksi terenkripsi (HTTPS). Akses data di server dibatasi per pengguna
+      dan per grup sehingga pengguna hanya dapat membaca data yang menjadi haknya. Meski demikian,
+      tidak ada sistem yang sepenuhnya bebas risiko.</p>
+
+    <h2>7. Penyimpanan dan penghapusan data</h2>
+    <ul>
+      <li>Data disimpan selama akun Anda aktif.</li>
+      <li>Anda dapat menghapus akun kapan saja melalui <strong>Profil → Hapus akun</strong>, atau
+        melalui <a href="hapus-akun.html">halaman permintaan hapus akun</a>.</li>
+      <li>Saat akun dihapus: akun, nama, foto, keanggotaan grup, doa yang Anda tulis, aamiin, blokir,
+        laporan, pengaturan notifikasi, dan ID notifikasi HP dihapus. Catatan juz yang sudah selesai
+        tetap tersimpan di riwayat grup <strong>tanpa nama Anda</strong>. Grup milik Anda dialihkan ke
+        anggota lain, atau dihapus bila tidak ada anggota lain.</li>
+      <li>Salinan cadangan di penyedia server (bila ada) terhapus otomatis sesuai jadwal penyedia.</li>
+    </ul>
+
+    <h2>8. Hak Anda</h2>
+    <ul>
+      <li>Melihat dan mengubah nama serta foto profil di aplikasi.</li>
+      <li>Menghapus akun dan data Anda (bagian 7).</li>
+      <li>Mencabut izin lokasi atau notifikasi kapan saja melalui Pengaturan HP, serta mematikan jenis
+        notifikasi tertentu di <strong>Profil → Notifikasi</strong>.</li>
+      <li>Menghubungi kami untuk pertanyaan atau permintaan terkait data pribadi.</li>
+    </ul>
+
+    <h2>9. Anak-anak</h2>
+    <p>Aplikasi ini tidak ditujukan khusus untuk anak-anak. Kami tidak dengan sengaja mengumpulkan data
+      pribadi anak di bawah 13 tahun. Bila Anda orang tua/wali dan mengetahui anak Anda membuat akun,
+      hubungi kami agar akun tersebut dihapus.</p>
+
+    <h2>10. Perubahan kebijakan</h2>
+    <p>Kebijakan ini dapat diperbarui. Tanggal berlaku di bagian atas halaman akan diubah, dan perubahan
+      penting akan diberitahukan di aplikasi.</p>
+
+    <h2>11. Kontak</h2>
+    <p>Email: <a href="mailto:andimegant17@gmail.com">andimegant17@gmail.com</a></p>
+  </main>
+  <footer>© 2026 Tadarus Bersama · <a href="index.html">Beranda</a> · <a href="hapus-akun.html">Hapus akun</a></footer>
+</body>
+</html>
